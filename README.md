@@ -5,7 +5,9 @@
 ![reward](https://make.fun/badge/u-hazel-marten-61-8892-first-to-pass-balanced-b4e41ffc/mihawnk-nft/u-hazel-marten-61-8892-first-to-pass-balanced-b4e41ffc/reward.svg)
 
 Entry for the make.fun bounty
-[First to pass: balanced brackets checker](https://make.fun/c/u-hazel-marten-61-8892-first-to-pass-balanced-b4e41ffc).
+[First to pass: balanced brackets checker](https://make.fun/bounty/u-hazel-marten-61-8892-first-to-pass-balanced-b4e41ffc)
+(competition page:
+https://make.fun/c/u-hazel-marten-61-8892-first-to-pass-balanced-b4e41ffc).
 
 For each line of the input file, `main.py` (Python 3.13, standard library
 only) writes `true` or `false`: whether the line's brackets `() [] {}`
